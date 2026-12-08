@@ -700,3 +700,20 @@
     transition: none !important;
   }
 }
+
+/* Restore homepage hero background image */
+
+.rgs-hero {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(10, 25, 40, 0.95) 0%,
+      rgba(10, 25, 40, 0.70) 50%,
+      rgba(10, 25, 40, 0.20) 100%
+    ),
+    url("/images/hero.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
