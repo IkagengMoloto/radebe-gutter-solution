@@ -1,4 +1,4 @@
-
+import GoogleReviews from "../components/GoogleReviews";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import {
@@ -426,6 +426,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+      {/* GOOGLE CUSTOMER REVIEWS */}
+<GoogleReviews />
 
       {/* FOOTER */}
       <footer className="rgs-footer">

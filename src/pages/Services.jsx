@@ -21,14 +21,19 @@ export default function Services() {
       title: "Seamless Gutter Installation",
       description:
         "Custom-made seamless gutters manufactured on-site for residential, commercial and industrial properties.",
+      featured: true,
       features: [
-        "0.53 Chromadek steel",
-        "White, Bronze, Black and Wheat colours",
-        "Reduced joints and potential leak points",
-        "Professional installation"
-      ],
-      price: "From R120 per metre",
-      featured: true
+        "100 × 125 mm domestic gutters",
+        "125 × 150 mm industrial gutters",
+        "0.48 mm Chromadek steel",
+        "Seamless, joint-free and leak-free design",
+        "Professional installation",
+        "Foundation protection",
+        "Long-term cost savings",
+        "Rust-resistant construction",
+        "Easy maintenance",
+        "20-year guarantee"
+      ]
     },
     {
       icon: ShieldCheck,
@@ -92,8 +97,30 @@ export default function Services() {
     }
   ];
 
+  // Approximate digital representations of client-supplied colours.
+  const gutterColours = [
+    { name: "Black", colour: "#111820" },
+    { name: "Armour Grey", colour: "#839395" },
+    { name: "Kalahari Tan", colour: "#a9805d" },
+    { name: "Silver White", colour: "#dce0df" },
+    { name: "Bronze", colour: "#382b20" },
+    { name: "African Cream", colour: "#bdb99a" },
+    { name: "Wheat", colour: "#c09d7b" },
+    { name: "Azure Blue", colour: "#174264" },
+    { name: "Cape Red", colour: "#622626" },
+    { name: "Tuscan Clay", colour: "#9d5145" },
+    { name: "Safari Brown", colour: "#462825" },
+    { name: "Charcoal", colour: "#2d343b" },
+    { name: "Dark Grey", colour: "#344144" },
+    { name: "Gemsbok Sand", colour: "#b69a86" },
+    { name: "Colonial Green", colour: "#204a3c" },
+    { name: "Charcoal Grey", colour: "#29343b" }
+  ];
+
   return (
     <main className="services-page">
+
+      {/* PAGE BANNER */}
       <section className="services-banner">
         <span>RADEBE GUTTER SOLUTION</span>
         <h1>Our Professional Services</h1>
@@ -103,6 +130,7 @@ export default function Services() {
         </p>
       </section>
 
+      {/* INTRODUCTION */}
       <section className="services-intro">
         <span className="services-label">WHAT WE OFFER</span>
         <h2>Your One-Stop Gutter Shop</h2>
@@ -113,6 +141,7 @@ export default function Services() {
         </p>
       </section>
 
+      {/* SERVICE CARDS */}
       <section className="services-list">
         {services.map((service) => {
           const Icon = service.icon;
@@ -146,13 +175,6 @@ export default function Services() {
                 ))}
               </ul>
 
-              {service.price && (
-                <div className="services-price">
-                  {service.price}
-                  <small>Installation included. T&Cs apply.</small>
-                </div>
-              )}
-
               <Link to="/contact" className="services-quote">
                 Request a Quote <ArrowRight size={17} />
               </Link>
@@ -161,6 +183,7 @@ export default function Services() {
         })}
       </section>
 
+      {/* BENEFITS */}
       <section className="services-benefits">
         <div className="services-benefits-heading">
           <span className="services-label">WHY CHOOSE US</span>
@@ -188,7 +211,7 @@ export default function Services() {
 
           <div>
             <CheckCircle2 size={34} />
-            <h3>Competitive Pricing</h3>
+            <h3>Competitive Quotations</h3>
             <p>
               We aim to beat qualifying written quotations,
               subject to terms and conditions.
@@ -197,37 +220,43 @@ export default function Services() {
         </div>
       </section>
 
+      {/* GUTTER COLOURS */}
       <section className="services-colours">
-        <span className="services-label">AVAILABLE FINISHES</span>
+        <span className="services-label">
+          AVAILABLE FINISHES
+        </span>
+
         <h2>Choose Your Gutter Colour</h2>
+
         <p>
-          Our seamless gutters are available in a range
-          of colours to complement your property.
+          Explore our range of gutter colours designed to
+          complement your property's roof and exterior.
         </p>
 
         <div className="gutter-colours">
-          {[
-            { name: "White", colour: "#f5f5f0" },
-            { name: "Bronze", colour: "#806044" },
-            { name: "Black", colour: "#222222" },
-            { name: "Wheat / Cream", colour: "#dfd0ad" }
-          ].map((item) => (
+          {gutterColours.map((item) => (
             <div className="gutter-colour" key={item.name}>
               <div
                 className="colour-swatch"
                 style={{ backgroundColor: item.colour }}
+                role="img"
+                aria-label={`${item.name} colour sample`}
               />
               <span>{item.name}</span>
             </div>
           ))}
         </div>
+
         <p className="colour-note">
-          Colours shown are illustrative. Actual finishes may vary.
+          Colours shown are illustrative. Actual finishes may
+          vary depending on material, lighting and availability.
         </p>
       </section>
 
+      {/* CONTACT */}
       <section className="services-cta">
         <h2>Need a Free Gutter Installation Quote?</h2>
+
         <p>
           Speak directly to our installer and get professional
           advice for your home or business.
@@ -243,8 +272,12 @@ export default function Services() {
             Request a Quote <ArrowRight size={18} />
           </a>
 
-          <a href="tel:0796322508" className="services-call">
-            <Phone size={18} /> Call Us
+          <a
+            href="tel:0796322508"
+            className="services-call"
+          >
+            <Phone size={18} />
+            Call Us
           </a>
         </div>
       </section>

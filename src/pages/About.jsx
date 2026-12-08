@@ -1,4 +1,4 @@
-
+﻿
 import {
   CheckCircle,
   ShieldCheck,
@@ -22,7 +22,7 @@ export default function About() {
     },
     {
       icon: Award,
-      title: "50+ Completed Projects",
+      title: "150+ Completed Projects",
       description:
         "We have completed over 50 gutter installation projects across Gauteng."
     },
@@ -105,7 +105,7 @@ export default function About() {
       {/* COMPANY EXPERIENCE */}
       <section className="about-stats">
         <div>
-          <h3>50+</h3>
+          <h3>150+</h3>
           <p>Completed Projects</p>
         </div>
 
@@ -239,3 +239,4 @@ export default function About() {
     </main>
   );
 }
+
