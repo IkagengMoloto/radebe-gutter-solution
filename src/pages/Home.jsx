@@ -53,7 +53,7 @@ const services = [
 const projects = [
   { image: "/images/project1.jpg", title: "Gutter Installation" },
   { image: "/images/project2.jpg", title: "Roofline Finishing" },
-  { image: "/images/project3.jpg", title: "Guttering Workmanship" },
+  { image: "/images/project11.jpg", title: "Guttering Workmanship" },
 ];
 
 const faqs = [
